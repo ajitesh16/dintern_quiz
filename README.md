@@ -44,3 +44,7 @@ Upload the extracted project files (`index.html`, `style.css`, `script.js`, `REA
 ## Notes
 
 All questions and answers are predefined in `script.js`. The application runs entirely in the browser and does not require a server or database.
+
+## Screenshots<img width="1317" height="989" alt="Screenshot 2026-12-10 211524" src="https://github.com/user-attachments/assets/3342cc50-846c-4ad6-a435-92409bfccb00" />
+<img width="668" height="493" alt="Screenshot 2026-12-10 211358" src="https://github.com/user-attachments/assets/ff54c0cb-f190-42e1-9112-59e4e2ceaf9c" />
+<img width="669" height="487" alt="Screenshot 2026-12-10 211253" src="https://github.com/user-attachments/assets/df0b96b5-7833-4fb7-a887-929b6e8dbd16" />
