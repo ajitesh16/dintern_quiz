@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="An interactive multiple-choice quiz application built with HTML, CSS and JavaScript." />
+  <title>Quizlet — Interactive Quiz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Quizlet home"><span class="brand-mark">Q</span> quiz<span>lab</span></a>
+    <div class="topbar-tag"><span class="live-dot"></span> KNOWLEDGE MODE: ON</div>
+  </header>
+
+  <main class="app-shell">
+    <section class="intro" id="introScreen">
+      <div class="intro-badge"><span>✦</span> THE DAILY BRAIN BOOST</div>
+      <h1>Think sharp.<br><span class="gradient">Play smart.</span></h1>
+      <p class="intro-copy">A quick knowledge challenge to test what you know. Eight questions, four options each. How high can you score?</p>
+      <div class="intro-stats">
+        <div><strong>08</strong><span>Questions</span></div>
+        <i></i>
+        <div><strong>04</strong><span>Options each</span></div>
+        <i></i>
+        <div><strong>∞</strong><span>Retry attempts</span></div>
+      </div>
+      <button class="primary-button" id="startButton">Start the quiz <span>↗</span></button>
+      <p class="intro-footnote"><span>◷</span> Take your time — there's no timer.</p>
+    </section>
+
+    <section class="quiz-card hidden" id="quizScreen" aria-live="polite">
+      <div class="quiz-topline">
+        <span class="eyebrow">KNOWLEDGE CHECK</span>
+        <span class="question-counter" id="questionCounter">QUESTION 01 / 08</span>
+      </div>
+      <div class="progress-track" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0" id="progressTrack">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+
+      <div class="question-area">
+        <div class="question-category" id="questionCategory">WEB DEVELOPMENT</div>
+        <h2 id="questionText">Question goes here?</h2>
+        <p class="question-hint">Choose one answer to continue.</p>
+        <div class="options-list" id="optionsList"></div>
+      </div>
+
+      <div class="quiz-footer">
+        <span class="selection-note" id="selectionNote">Select an option to unlock the next step.</span>
+        <button class="next-button" id="nextButton" disabled>Next question <span>→</span></button>
+      </div>
+    </section>
+
+    <section class="result-card hidden" id="resultScreen">
+      <div class="result-icon" id="resultIcon">✦</div>
+      <p class="eyebrow">QUIZ COMPLETED</p>
+      <h2 id="resultHeading">Nicely done!</h2>
+      <p class="result-copy" id="resultCopy">Here's how you performed.</p>
+      <div class="score-ring" id="scoreRing">
+        <div><strong id="scoreValue">0/8</strong><span>YOUR SCORE</span></div>
+      </div>
+      <div class="result-stats">
+        <div><strong id="correctValue">0</strong><span>Correct</span></div>
+        <div><strong id="incorrectValue">0</strong><span>Incorrect</span></div>
+        <div><strong id="percentageValue">0%</strong><span>Accuracy</span></div>
+      </div>
+      <button class="primary-button" id="restartButton">Try again <span>↻</span></button>
+      <p class="result-footnote">Every attempt is a chance to learn something new.</p>
+    </section>
+
+    <footer class="app-footer">
+      <span>QUIZLAB <span class="footer-dot">•</span> BUILT FOR CURIOUS MINDS</span>
+      <span>HTML · CSS · JAVASCRIPT</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
